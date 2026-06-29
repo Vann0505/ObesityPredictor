@@ -465,7 +465,7 @@ if predict_btn:
       </div>
       <div style="color:#3a5060;font-size:.73rem;padding:.7rem 1.5rem 1rem;
                   border-top:1px solid rgba(0,210,180,.08);">
-        ⚠️ Hasil ini bukan diagnosis medis. Konsultasikan dengan dokter untuk penanganan lebih lanjut.
+        Hasil ini bukan diagnosis medis.
       </div>
     </div>
     """, unsafe_allow_html=True)
